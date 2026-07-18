@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="RITM — un program digital de 30 de zile pentru disciplină, claritate și inițiativă." />
+  <title>RITM — 30 de zile pe bune</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="nav wrap">
+    <a class="brand" href="#acasa" aria-label="RITM, pagina principală">
+      <span class="brand-mark">R</span><span>RITM</span>
+    </a>
+    <nav aria-label="Navigație principală">
+      <a href="#program">Program</a>
+      <a href="#cum-functioneaza">Cum funcționează</a>
+      <a href="#pret">Preț</a>
+    </nav>
+    <button class="button button-small button-dark" data-open-checkout>Începe acum <span>↗</span></button>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="acasa">
+      <div class="eyebrow"><i></i> Următoarea grupă începe azi</div>
+      <h1>Nu-ți lipsește<br><em>motivația.</em><br>Îți lipsește ritmul.</h1>
+      <div class="hero-bottom">
+        <p>30 de zile. O idee clară, o acțiune reală și zero discursuri goale. Construiește disciplina care rămâne și când cheful dispare.</p>
+        <div class="hero-actions">
+          <button class="button button-primary" data-open-checkout>Intră în program <span>↗</span></button>
+          <button class="text-button" data-start-demo>Vezi lecția demonstrativă <span>↓</span></button>
+        </div>
+      </div>
+      <div class="hero-stamp" aria-hidden="true">
+        <span>30</span><small>ZILE<br>PE BUNE</small>
+      </div>
+    </section>
+
+    <section class="marquee" aria-label="Temele programului">
+      <div>
+        <span>CLARITATE</span><b>✦</b><span>DISCIPLINĂ</span><b>✦</b><span>BANI</span><b>✦</b><span>CURAJ</span><b>✦</b><span>VÂNZĂRI</span><b>✦</b><span>RELAȚII</span><b>✦</b>
+        <span>CLARITATE</span><b>✦</b><span>DISCIPLINĂ</span><b>✦</b><span>BANI</span><b>✦</b><span>CURAJ</span><b>✦</b><span>VÂNZĂRI</span><b>✦</b><span>RELAȚII</span><b>✦</b>
+      </div>
+    </section>
+
+    <section class="manifesto wrap section-pad">
+      <p class="section-label">[ De ce RITM ]</p>
+      <div>
+        <h2>Inspirația te pornește.<br>Un sistem te duce până la capăt.</h2>
+        <p>Am transformat ideile universale întâlnite în poveștile antreprenorilor — inițiativă, consecvență, vânzare, reziliență — într-un traseu original și practic. Nu copiezi viața altcuiva. Îți construiești propria direcție.</p>
+      </div>
+    </section>
+
+    <section class="course-shell" id="program">
+      <div class="course wrap">
+        <div class="course-top">
+          <div>
+            <p class="section-label light">[ Experiența ta zilnică ]</p>
+            <h2>Astăzi faci un pas.<br>Mâine îl primești pe următorul.</h2>
+          </div>
+          <div class="progress-summary">
+            <span>Progres demonstrativ</span>
+            <strong><b id="completed-count">0</b> / 30 zile</strong>
+            <div class="progress-track"><i id="progress-bar"></i></div>
+          </div>
+        </div>
+
+        <div class="app-card" id="demo">
+          <aside class="day-list">
+            <div class="day-list-title"><span>PARCURS</span><small>30 ZILE</small></div>
+            <div id="days"></div>
+          </aside>
+          <article class="lesson" id="lesson">
+            <div class="lesson-head">
+              <span class="lesson-tag" id="lesson-tag">FUNDAMENT</span>
+              <span class="lesson-time">12 MIN <i></i></span>
+            </div>
+            <p class="lesson-number" id="lesson-number">ZIUA 01 / 30</p>
+            <h3 id="lesson-title">Inventarul adevărului</h3>
+            <p class="lesson-lead" id="lesson-lead">Nu poți schimba ceea ce eviți să măsori. Astăzi nu repari nimic. Doar vezi clar punctul din care pleci.</p>
+
+            <div class="lesson-idea">
+              <span>IDEA DE AZI</span>
+              <p id="lesson-idea">Claritatea nu apare când te gândești mai mult, ci când pui realitatea pe hârtie.</p>
+            </div>
+
+            <div class="challenge">
+              <div class="challenge-icon">↗</div>
+              <div>
+                <span>PROVOCAREA DE 10 MINUTE</span>
+                <p id="lesson-challenge">Scrie trei lucruri care merg bine, trei care te țin pe loc și un singur rezultat pe care îl vrei în următoarele 30 de zile.</p>
+              </div>
+            </div>
+
+            <label class="reflection-label" for="reflection">Răspunsul tău</label>
+            <textarea id="reflection" rows="3" placeholder="Scrie aici. Răspunsul rămâne salvat pe dispozitivul tău."></textarea>
+            <button class="button button-primary complete-button" id="complete-day">Marchează ziua ca terminată <span>✓</span></button>
+          </article>
+        </div>
+        <p class="demo-note">Aceasta este o demonstrație interactivă. În produsul final, o lecție nouă se deblochează zilnic.</p>
+      </div>
+    </section>
+
+    <section class="process wrap section-pad" id="cum-functioneaza">
+      <p class="section-label">[ Cum funcționează ]</p>
+      <div class="process-grid">
+        <article><span>01</span><h3>Primești o idee</h3><p>O lecție scurtă și directă. Fără teorie umflată, fără o oră pierdută.</p></article>
+        <article><span>02</span><h3>O pui în mișcare</h3><p>Fiecare zi are o acțiune mică, măsurabilă, făcută în lumea reală.</p></article>
+        <article><span>03</span><h3>Îți vezi progresul</h3><p>Notezi, bifezi și construiești o serie pe care nu vrei s-o întrerupi.</p></article>
+      </div>
+    </section>
+
+    <section class="curriculum wrap section-pad">
+      <div class="curriculum-copy">
+        <p class="section-label">[ Cele 4 etape ]</p>
+        <h2>Un drum, nu o colecție de citate.</h2>
+        <p>Fiecare săptămână schimbă accentul. Exercițiile nu se repetă, iar dificultatea crește treptat.</p>
+      </div>
+      <div class="phases">
+        <article class="active"><span>01</span><div><small>ZILELE 1—7</small><h3>Vezi clar</h3><p>Direcție, valori, energie și eliminarea zgomotului.</p></div><b>↗</b></article>
+        <article><span>02</span><div><small>ZILELE 8—14</small><h3>Învață să vinzi</h3><p>Valoare, probleme reale, ofertă și conversații curajoase.</p></div><b>↗</b></article>
+        <article><span>03</span><div><small>ZILELE 15—21</small><h3>Construiește relații</h3><p>Reputație, networking, mentori și comunicare.</p></div><b>↗</b></article>
+        <article><span>04</span><div><small>ZILELE 22—30</small><h3>Joacă pe termen lung</h3><p>Bani, sisteme, risc, eșec și planul următoarelor 90 de zile.</p></div><b>↗</b></article>
+      </div>
+    </section>
+
+    <section class="price-section" id="pret">
+      <div class="wrap price-wrap">
+        <div>
+          <p class="section-label light">[ O decizie simplă ]</p>
+          <h2>Mai puțin decât<br>o ieșire în oraș.<br><em>Mai mult decât<br>încă un clip salvat.</em></h2>
+        </div>
+        <div class="price-card">
+          <div class="price-card-top"><span>ACCES COMPLET</span><span>PLATĂ UNICĂ</span></div>
+          <div class="price"><strong>100</strong><span>LEI</span></div>
+          <ul>
+            <li><span>✓</span> 30 de lecții originale</li>
+            <li><span>✓</span> 30 de provocări practice</li>
+            <li><span>✓</span> Jurnal personal și progres salvat</li>
+            <li><span>✓</span> Acces 12 luni</li>
+            <li><span>✓</span> Garanție 14 zile</li>
+          </ul>
+          <button class="button button-primary button-full" data-open-checkout>Începe azi <span>↗</span></button>
+          <small>Plată securizată · Fără abonament · Acces imediat</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta wrap">
+      <span class="section-label">[ Ziua 1 poate fi azi ]</span>
+      <h2>Nu aștepta să te simți pregătit.</h2>
+      <button class="button button-dark" data-open-checkout>Intră în RITM <span>↗</span></button>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <div class="brand"><span class="brand-mark">R</span><span>RITM</span></div>
+    <p>Educație practică pentru oameni care vor să se miște.</p>
+    <div><a href="#">Termeni</a><a href="#">Confidențialitate</a><a href="mailto:salut@ritm.ro">Contact</a></div>
+    <small>© 2026 RITM. Conținut educațional. Rezultatele depind de acțiunile fiecăruia.</small>
+  </footer>
+
+  <dialog id="checkout-modal">
+    <button class="modal-close" aria-label="Închide">×</button>
+    <p class="section-label">[ Înscriere ]</p>
+    <h2>Intră în RITM.</h2>
+    <p class="modal-intro">30 de zile de lecții și acțiuni practice.</p>
+    <div class="order-line"><span>Program digital RITM</span><strong>100 lei</strong></div>
+    <form id="checkout-form">
+      <label>Nume<input name="name" autocomplete="name" required placeholder="Numele tău" /></label>
+      <label>Email<input type="email" name="email" autocomplete="email" required placeholder="tu@email.ro" /></label>
+      <button class="button button-primary button-full" type="submit">Continuă spre plată <span>↗</span></button>
+    </form>
+    <small>Checkout demonstrativ — nu se procesează nicio plată.</small>
+  </dialog>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
